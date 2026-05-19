@@ -50,6 +50,7 @@ namespace Hotel_Manager_NoDb
                 Status = status
             };
 
+
             //3. pass the actual object with values to the AddRoom method and store the bool value it returns
             bool added = manager.AddRoom(newRoom);
 
